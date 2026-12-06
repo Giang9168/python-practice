@@ -1,2 +1,2 @@
-values = [int(value) for value in input().split()]
+values = [int(x) for x in input().split()
 print(max(values))
